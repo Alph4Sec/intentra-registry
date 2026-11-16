@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-09T05:39:45.797Z",
+  "generated": "2026-11-16T05:48:05.258Z",
   "sources": [
     "uniswap-universal-router",
     "aave-bgd-labs",
@@ -332,6 +332,41 @@
         ]
       },
       "0xb7d402138cb01bfe97d95181c849379d6ad14d19": {
+        "name": "AaveContract",
+        "protocol": "aave",
+        "tags": [
+          "lending"
+        ]
+      },
+      "0xd2cc30cb0e77b80a34b879ccb6da67799e4ecd83": {
+        "name": "AaveContract",
+        "protocol": "aave",
+        "tags": [
+          "lending"
+        ]
+      },
+      "0xa1138627412212e53c208e220696f14b0185a82c": {
+        "name": "AaveContract",
+        "protocol": "aave",
+        "tags": [
+          "lending"
+        ]
+      },
+      "0xc898f87b572018ed25f501ffd620894a32dca1ac": {
+        "name": "AaveContract",
+        "protocol": "aave",
+        "tags": [
+          "lending"
+        ]
+      },
+      "0x4ae46995af9ed4f4edfc6ff1523b114ee4d7053a": {
+        "name": "AaveContract",
+        "protocol": "aave",
+        "tags": [
+          "lending"
+        ]
+      },
+      "0xaee8b0666bf8a584e9d67bfaa65007e74c70b26a": {
         "name": "AaveContract",
         "protocol": "aave",
         "tags": [
@@ -2460,6 +2495,27 @@
         ]
       },
       "0xbd1bc41479d0b58167584980fe57fda913d4fb73": {
+        "name": "AaveContract",
+        "protocol": "aave",
+        "tags": [
+          "lending"
+        ]
+      },
+      "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e": {
+        "name": "AaveContract",
+        "protocol": "aave",
+        "tags": [
+          "lending"
+        ]
+      },
+      "0x0914fc8025d04739aa9bf2fa6c454db159e78e35": {
+        "name": "AaveContract",
+        "protocol": "aave",
+        "tags": [
+          "lending"
+        ]
+      },
+      "0xe5e56b2db3d13687b791004004f3c29776d97816": {
         "name": "AaveContract",
         "protocol": "aave",
         "tags": [
