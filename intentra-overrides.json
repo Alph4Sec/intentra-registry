@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-16T05:48:05.258Z",
+  "generated": "2026-11-23T06:53:19.648Z",
   "sources": [
     "uniswap-universal-router",
     "aave-bgd-labs",
@@ -86,7 +86,7 @@
           "lending"
         ]
       },
-      "0x728a138a4823392c2efa55e028d434f526fe03cf": {
+      "0x4295fe69b3e978eb511e4558b4407ad871612fcb": {
         "name": "AaveContract",
         "protocol": "aave",
         "tags": [
@@ -2522,7 +2522,7 @@
           "lending"
         ]
       },
-      "0x6d414cd0d5eaf8c43200ac0c325a7e2ad83b8be6": {
+      "0xc27a4d7ac0623b129919786d88714ef16132beae": {
         "name": "AaveContract",
         "protocol": "aave",
         "tags": [
